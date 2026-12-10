@@ -1,0 +1,34 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "The Last Blade 2",
+  "system": "Dreamcast",
+  "type": "recomp",
+  "project": "The Last Blade 2 Recompiled",
+  "status": "in-progress",
+  "targets": [
+    "macOS"
+  ],
+  "toolchain": "dreamcomp",
+  "approach": "Static recompilation for Apple Silicon, based on danielgomesvieira2000/dreamcomp.",
+  "original": {
+    "region": "Japan",
+    "revision": "Final Edition",
+    "serial": "T3107M"
+  },
+  "maintainers": [
+    {
+      "name": "EddyKine",
+      "link": "https://github.com/EddyKine"
+    }
+  ],
+  "links": [
+    {
+      "label": "Upstream: dreamcomp",
+      "url": "https://github.com/danielgomesvieira2000/dreamcomp"
+    }
+  ],
+  "help": [
+    "Test the source build on a clean Apple Silicon Mac and report the macOS version, chip and any build errors in GitHub Issues."
+  ],
+  "notes": "Local testing was carried out on Apple M4. Clean-machine builds and portability across Macs are not yet verified. Source only; no public binary release. Original game by SNK."
+}
